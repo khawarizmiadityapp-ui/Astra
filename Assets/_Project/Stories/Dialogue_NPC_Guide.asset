@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f10aae8914d455d4da3b3aa473652a4e, type: 3}
+  m_Name: Dialogue_NPC_Guide
+  m_EditorClassIdentifier: Assembly-CSharp::Astra.Dialogue.DialogueData
+  lines:
+  - speakerName: Pemandu Desa
+    useProtagonistPortrait: 0
+    customPortrait: {fileID: 21300000, guid: 702bf861a2ea4b9479784d76040640d5, type: 3}
+    text: Selamat datang di Luminara Village, {MC}! Baru pertama kali berkunjung ke sini?
+  - speakerName: '{MC}'
+    useProtagonistPortrait: 1
+    customPortrait: {fileID: 0}
+    text: Iya, aku baru tiba melewati jembatan selatan. Suasana desanya tenang sekali.
+  - speakerName: Pemandu Desa
+    useProtagonistPortrait: 0
+    customPortrait: {fileID: 21300000, guid: 702bf861a2ea4b9479784d76040640d5, type: 3}
+    text: Silakan berkeliling dulu! Di utara alun-alun ada Aula Guild, di barat ada penginapan, dan di timur ada toko roti.

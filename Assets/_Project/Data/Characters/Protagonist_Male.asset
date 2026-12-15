@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f8d4ac6193ba5b49974fa35d55a481a, type: 3}
+  m_Name: Protagonist_Male
+  m_EditorClassIdentifier: Assembly-CSharp::Astra.Core.ProtagonistData
+  characterType: 1
+  characterId: protagonist_male
+  displayName: Mika
+  defaultSprite: {fileID: -1209271265, guid: 8084f0a96ed0d964bbd06f60ff7b59a5, type: 3}
+  portraitSprite: {fileID: 21300000, guid: 702bf861a2ea4b9479784d76040640d5, type: 3}
+  animatorController: {fileID: 9100000, guid: 1d395954e9b12d149ba569e06be7c428, type: 2}
+  dialogueVariantKey: male
